@@ -1,7 +1,12 @@
 <?php
-    include_once ('elements/header.php')
-?>
+    include_once ('elements/header.php'); 
 
+?>
+   <?php
+
+   require_once __DIR__ . '/../jjr-tech/config/site.php';
+
+   ?>
     <!--<< Breadcrumb Section Start >>-->
     <div class="breadcrumb-wrapper bg-cover" style="background-image: url('assets/img/breadcrumb.jpg');">
         <div class="border-shape">
@@ -76,7 +81,7 @@
                                     <div class="content">
                                         <p>Make a Quote</p>
                                         <h3>
-                                            <a href="mailto:infotech@gmail.com">Infotech@gmail.com</a>
+                                            <a href="<?= htmlspecialchars($site['contact']['email']); ?>"> <?= htmlspecialchars($site['contact']['email']); ?></a>
                                         </h3>
                                     </div>
                                 </div>

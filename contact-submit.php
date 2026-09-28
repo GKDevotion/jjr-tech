@@ -17,7 +17,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     }
 
     // Receiver email
-    $to = "hello@jjrtech.io";
+    $to = "support@jjrtech.io";
 
     // Email subject
     $subject = "New Contact Form Enquiry - JJR Tech";
@@ -51,7 +51,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     // Email headers
     $headers  = "MIME-Version: 1.0\r\n";
     $headers .= "Content-Type: text/html; charset=UTF-8\r\n";
-    $headers .= "From: JJR Tech Website <hello@jjrtech.io>\r\n";
+    $headers .= "From: JJR Tech Website <support@jjrtech.io>\r\n";
     $headers .= "Reply-To: " . $email . "\r\n";
 
     // Send email

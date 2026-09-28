@@ -6,7 +6,7 @@ $site = [
 
     'contact' => [
         'address' => '4648 Rocky Road, Philadelphia, PA',
-        'email' => 'info@example.com',
+        'email' => 'support@jjrtech.io',
         'phone' => '+1 208-555-0112',
     ],
 
