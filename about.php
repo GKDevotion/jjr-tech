@@ -552,7 +552,7 @@
     </section>
 
     <!-- Brand Section Start -->
-    <div class="brand-section fix section-padding pt-0">
+    <div class="brand-section fix section-padding pt-0 d-none">
         <div class="container">
             <div class="brand-wrapper">
                 <h6 class="text-center wow fadeInUp" data-wow-delay=".3s">1k + Brands Trust Us</h6>
