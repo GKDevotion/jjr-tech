@@ -172,7 +172,7 @@ $service = $services[$slug];
                                             class="<?= $serviceSlug === $slug ? 'active' : '' ?>">
 
                                             <a
-                                                href="service-detail.php?slug=<?= urlencode($serviceSlug) ?>">
+                                                href="service-details.php?slug=<?= urlencode($serviceSlug) ?>">
 
                                                 <?= htmlspecialchars($serviceItem['title']) ?>
 
