@@ -4,7 +4,7 @@
 ?>
    <?php
 
-   require_once __DIR__ . '/../jjr-tech/config/site.php';
+   require_once ('config/site.php');
 
    ?>
     <!--<< Breadcrumb Section Start >>-->
